@@ -15,9 +15,10 @@
 1. Install pass-simple
 
     ```bash
-    brew tap shemeshg/tap
-    brew trust shemeshg/tap    
-    brew install --cask shemeshg/homebrew-tap/pass-simple
+    brew remove --cask  pass-simple
+    brew tap open-tap/casks
+    brew trust open-tap/casks    
+    brew install --cask open-tap/casks/pass-simple
     ```
 
 1. "XYZ Is Damaged and Can’t Be Opened. You Should Move It To The Trash"
